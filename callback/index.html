@@ -1,0 +1,8 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Connecting… | Postloop</title>
+<style>body{background:#0b0b0b;color:#eee;font:17px system-ui,sans-serif;text-align:center;padding:80px 20px}a{color:#f5a742}</style></head>
+<body><p>Finishing TikTok connection…</p>
+<p style="color:#999;font-size:14px">If nothing happens, make sure the Postloop operator console is running, then <a id="go" href="#">continue</a>.</p>
+<script>
+// Hands the TikTok login code to the local app on this computer. The code is single-use and useless without the app's secret.
+var u="http://127.0.0.1:5050/tiktok/callback"+location.search;document.getElementById("go").href=u;location.replace(u);
+</script></body></html>
