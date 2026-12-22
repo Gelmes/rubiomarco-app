@@ -17,3 +17,4 @@ ul.ticks{padding-left:20px;color:var(--mute)}footer{border-top:1px solid #222;ma
 footer a{color:var(--mute);margin-right:16px}.doc{max-width:760px}.doc h2{font-size:20px;margin:28px 0 6px}.doc p,.doc li{color:#c9d0d6}
 #how .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}.plats{margin-top:20px}
 @media(max-width:640px){nav{display:none}.btn{display:block;text-align:center}.btn.ghost{margin:10px 0 0}}
+.logo{display:inline-flex;align-items:center;gap:10px}.logo img{border-radius:8px;display:block}
